@@ -1,0 +1,66 @@
+name: App submission
+description: Suggest an iOS or iPadOS music app for the directory
+title: "[App] "
+labels: ["app submission"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: App name
+      description: As it appears on the App Store
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: App Store link
+      placeholder: https://apps.apple.com/us/app/slug/id123456789
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Synthesizers
+        - Keys and sound modules
+        - Samplers
+        - Granular and texture
+        - Drum machines and grooveboxes
+        - Sequencers and MIDI tools
+        - DAWs, hosts and mixers
+        - Loopers
+        - Effects and processors
+        - Generative and ambient
+        - Field recording and listening
+        - Audio editors and analysis
+        - Instruments and controllers
+        - Practice and learning
+        - DJ and live performance
+        - Toys and experiments
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What it does
+      description: One or two sentences. What the app is and what it does, not whether it is good. No prices.
+    validations:
+      required: true
+  - type: checkboxes
+    id: notes
+    attributes:
+      label: Notes
+      description: Only tick what you have checked yourself
+      options:
+        - label: Loads as an AUv3 plugin in a host
+        - label: iPad only
+        - label: Built for the iPhone Duo
+        - label: Free to download, core app included
+        - label: One purchase, no subscription
+  - type: input
+    id: relationship
+    attributes:
+      label: Do you make this app?
+      description: Optional. Self-submissions are welcome, it just helps to know.
